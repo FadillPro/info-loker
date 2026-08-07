@@ -5,4 +5,4 @@ aturannya simple cuman ikutin dibawah ini
 **\* Nama, [LinkedIn/GitHub/Website](Alamat URL).**   
 
 Berikut adalah daftar Volunter yang diterima:
-
+* Aziz syahputra
